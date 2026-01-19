@@ -1,0 +1,18 @@
+{"location":"script.js:10","message":"Theme initialization","data":{"savedTheme":null,"currentTheme":"light"},"timestamp":1768821067397,"sessionId":"debug-session","runId":"init","hypothesisId":"A"}
+{"location":"script.js:19","message":"Theme toggle clicked","data":{"oldTheme":"light","newTheme":"dark"},"timestamp":1768821076124,"sessionId":"debug-session","runId":"toggle","hypothesisId":"A"}
+{"location":"script.js:25","message":"Theme saved to localStorage","data":{"storedValue":"dark","matches":true},"timestamp":1768821076125,"sessionId":"debug-session","runId":"toggle","hypothesisId":"A"}
+{"location":"script.js:25","message":"Theme saved to localStorage","data":{"storedValue":"light","matches":true},"timestamp":1768821077483,"sessionId":"debug-session","runId":"toggle","hypothesisId":"A"}
+{"location":"script.js:19","message":"Theme toggle clicked","data":{"oldTheme":"dark","newTheme":"light"},"timestamp":1768821077482,"sessionId":"debug-session","runId":"toggle","hypothesisId":"A"}
+{"location":"script.js:10","message":"Theme initialization","data":{"savedTheme":"light","currentTheme":"light"},"timestamp":1768821494387,"sessionId":"debug-session","runId":"init","hypothesisId":"A"}
+{"location":"script.js:19","message":"Theme toggle clicked","data":{"oldTheme":"light","newTheme":"dark"},"timestamp":1768821676459,"sessionId":"debug-session","runId":"toggle","hypothesisId":"A"}
+{"location":"script.js:25","message":"Theme saved to localStorage","data":{"storedValue":"dark","matches":true},"timestamp":1768821676460,"sessionId":"debug-session","runId":"toggle","hypothesisId":"A"}
+{"location":"script.js:10","message":"Theme initialization","data":{"savedTheme":"dark","currentTheme":"dark"},"timestamp":1768821780176,"sessionId":"debug-session","runId":"init","hypothesisId":"A"}
+{"location":"script.js:19","message":"Theme toggle clicked","data":{"oldTheme":"dark","newTheme":"light"},"timestamp":1768821782883,"sessionId":"debug-session","runId":"toggle","hypothesisId":"A"}
+{"location":"script.js:25","message":"Theme saved to localStorage","data":{"storedValue":"light","matches":true},"timestamp":1768821782884,"sessionId":"debug-session","runId":"toggle","hypothesisId":"A"}
+{"location":"script.js:10","message":"Theme initialization","data":{"savedTheme":"light","currentTheme":"light"},"timestamp":1768822264598,"sessionId":"debug-session","runId":"init","hypothesisId":"A"}
+{"location":"script.js:10","message":"Theme initialization","data":{"savedTheme":"light","currentTheme":"light"},"timestamp":1768822389019,"sessionId":"debug-session","runId":"init","hypothesisId":"A"}
+{"location":"script.js:19","message":"Theme toggle clicked","data":{"oldTheme":"light","newTheme":"dark"},"timestamp":1768822399565,"sessionId":"debug-session","runId":"toggle","hypothesisId":"A"}
+{"location":"script.js:25","message":"Theme saved to localStorage","data":{"storedValue":"dark","matches":true},"timestamp":1768822399566,"sessionId":"debug-session","runId":"toggle","hypothesisId":"A"}
+{"location":"script.js:25","message":"Theme saved to localStorage","data":{"storedValue":"light","matches":true},"timestamp":1768822409980,"sessionId":"debug-session","runId":"toggle","hypothesisId":"A"}
+{"location":"script.js:19","message":"Theme toggle clicked","data":{"oldTheme":"dark","newTheme":"light"},"timestamp":1768822409975,"sessionId":"debug-session","runId":"toggle","hypothesisId":"A"}
+{"location":"script.js:10","message":"Theme initialization","data":{"savedTheme":"light","currentTheme":"light"},"timestamp":1768822505362,"sessionId":"debug-session","runId":"init","hypothesisId":"A"}
